@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "command": "${env:LOCALAPPDATA}/dotnet-sdk/dotnet.exe",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/SmartTrafficController.csproj",
+                "--configuration", "Release",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "build-debug",
+            "command": "${env:LOCALAPPDATA}/dotnet-sdk/dotnet.exe",
+            "type": "process",
+            "args": [
+                "build",
+                "${workspaceFolder}/SmartTrafficController.csproj",
+                "--configuration", "Debug",
+                "/property:GenerateFullPaths=true",
+                "/consoleloggerparameters:NoSummary"
+            ],
+            "problemMatcher": "$msCompile",
+            "group": "build",
+            "presentation": {
+                "reveal": "silent"
+            }
+        }
+    ]
+}
